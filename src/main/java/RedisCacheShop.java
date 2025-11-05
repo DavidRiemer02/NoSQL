@@ -53,6 +53,7 @@ public class RedisCacheShop implements Shop{
         }
     }
 
+
     private static Connection getDBConnection() {
         try {
             Class.forName(DB_DRIVER);
